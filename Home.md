@@ -9,7 +9,7 @@ A magnet is glued under the wheel and every time it passes over a hall effect se
 
 # Build
 
-Glue two magnets 180 degrees apart on the wheel section
+Glue two magnets 180 degrees apart on the wheel section.  It matters which way up they go as the sensors only detect one magnetic polarity.  That's why I put the black dots on the second time I glued them..
 
 ![Wheel with magnets](https://github.com/wirebadger/mouse-wheel/blob/master/images/IMG_0185.JPG)
 
