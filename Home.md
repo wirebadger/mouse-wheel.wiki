@@ -23,6 +23,21 @@ The rest of the electronics will be housed in an aluminium enclosure and battery
 
 ![Electronics](https://github.com/wirebadger/mouse-wheel/blob/master/images/IMG_0183.JPG)
 
+
+DCCduino connections:
+
+|Pin | Function                  |
+|----|---------------------------|
+| 2  | Hall Effect sensor C1     |
+| 3  | Hall Effect sensor C2     |
+| 4  | Display Reset (acive low) |
+| A4 | SDA I2C line (pulled up to 5V with 4K7 resistor) |
+| A5 | SCL I2C line (pulled up to 5V with 4K7 resistor) |
+| 3V3 | Supply to sensor VCC |
+| 5V | Supply to display |
+| GND | Common ground |
+
+
 The display is the AdaFruit OLED 128x32 I2C module
 
 # Components
