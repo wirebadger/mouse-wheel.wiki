@@ -30,12 +30,14 @@ Pro Mini connections:
 |-----|-----|--------------------------|
 |D2|5| Hall Effect sensor C1 |
 |D3|6| Hall Effect sensor C2     |
-|D4|7| Display Reset (acive low) |
+|D4|7| Display Reset (active low) |
+|D8|11| Wake up switch | 
 |A4|-| SDA I2C line (pulled up to 3v3 with 4K7 resistor) |
 |A5|-| SCL I2C line (pulled up to 3v3 with 4K7 resistor) |
 |Vraw|24| Unregulated supply|
 |3V3|21| Supply to sensor and display|
 |GND|4| Common ground |
+|RXD|2| Pull low with 100k |
 
 
 The display is the AdaFruit OLED 128x32 I2C module
