@@ -24,18 +24,18 @@ The rest of the electronics will be housed in an aluminium enclosure and battery
 ![Electronics](https://github.com/wirebadger/mouse-wheel/blob/master/images/IMG_0183.JPG)
 
 
-DCCduino connections:
+Pro Mini connections:
 
-|Pin | Function                  |
-|----|---------------------------|
-| 2  | Hall Effect sensor C1     |
-| 3  | Hall Effect sensor C2     |
-| 4  | Display Reset (acive low) |
-| A4 | SDA I2C line (pulled up to 5V with 4K7 resistor) |
-| A5 | SCL I2C line (pulled up to 5V with 4K7 resistor) |
-| 3V3 | Supply to sensor VCC |
-| 5V | Supply to display |
-| GND | Common ground |
+|Name | Pin |Function                  |
+|-----|-----|--------------------------|
+|D2|5| Hall Effect sensor C1 |
+|D3|6| Hall Effect sensor C2     |
+|D4|7| Display Reset (acive low) |
+|A4|-| SDA I2C line (pulled up to 3v3 with 4K7 resistor) |
+|A5|-| SCL I2C line (pulled up to 3v3 with 4K7 resistor) |
+|Vraw|24| Unregulated supply|
+|3V3|21| Supply to sensor and display|
+|GND|4| Common ground |
 
 
 The display is the AdaFruit OLED 128x32 I2C module
@@ -46,7 +46,13 @@ The display is the AdaFruit OLED 128x32 I2C module
 
 [Sensor PCB](http://www.dx.com/p/high-torque-25mm-dc-12-0v-330rpm-encoder-precision-gear-motor-418535) Removed from Motor
 
+Was  
 [Nano DCCDuino](http://www.dx.com/p/new-nano-v3-0-module-atmega328p-au-improved-version-for-arduino-yellow-369070) Set Arduino IDE for Arduino Nano
+
+Now  
+Pro Mini
+Remove the LED resistor on the Pro Mini to save current
+
 
 ## Libraries
 Requires the Adafruit_GFX and Adafruit_SSD1306. Just install them using the library manager.
