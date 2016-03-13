@@ -38,7 +38,7 @@ Pro Mini connections:
 |Vraw|24| Unregulated supply|
 |3V3|21| Supply to sensor and display|
 |GND|4| Common ground |
-|RXD|2| Pull low with 100k |
+|RXD|2| Pull high with 100k |
 
 
 The display is the AdaFruit OLED 128x32 I2C module
@@ -56,7 +56,11 @@ Now
 Pro Mini
 Remove the LED resistor on the Pro Mini to save current
 
-
+| Condition  |Ibatt typ|
+|------------|---------|
+|Display On  | 20mA    |
+|Display Off | 4mA     |
+ 
 ## Libraries
 Requires the Adafruit_GFX and Adafruit_SSD1306. Just install them using the library manager.
 
