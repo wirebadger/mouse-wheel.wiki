@@ -31,9 +31,9 @@ Pro Mini connections:
 |D2|5| Hall Effect sensor C1 |
 |D3|6| Hall Effect sensor C2     |
 |D4|7| Display Reset (active low) |
-|D8|11| Wake up switch | 
-|A4|-| SDA I2C line (pulled up to 3v3 with 4K7 resistor) |
-|A5|-| SCL I2C line (pulled up to 3v3 with 4K7 resistor) |
+|D8|11| Wake up switch with 100k pullup to Vcc| 
+|A4|-| SDA I2C line (pulled up to  Vcc with 4K7 resistor) |
+|A5|-| SCL I2C line (pulled up to  Vcc with 4K7 resistor) |
 |A0|17| mid point of Vraw resistor divider (2x100k) |
 |Vraw|24| Unregulated supply|
 |3V3|21| Supply to sensor and display|
@@ -62,7 +62,12 @@ Remove the LED resistor on the Pro Mini to save current
 |Display Off | 4mA     |
  
 ## Libraries
-Requires the Adafruit_GFX and Adafruit_SSD1306. Just install them using the library manager.
+Requires the following libraries:
+* Adafruit_GFX
+* Adafruit_SSD1306
+* Pin Change Interrupt
+
+Just install them using the library manager.
 
 # Results
 
