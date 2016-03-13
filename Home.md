@@ -19,9 +19,13 @@ In terms of assembly, the wheel is made of special mouse safe plastic but the re
 
 Carefully lever off the round magnet from the motor, desolder the motor pins and remove the PCB assembly. Remove the right angle connector and swap the hall effect sensors to the back  of the PCB or else the PCB doesn't fit between the wheel and the housing. Solder dupont terminated wires from the reverse side of the PCB to terminals GND, C1, C2 and VCC.  Note that this module is (probably) 3V3.  Also remove R3, the LED's resistor just to disconnect the LED and save power.  No need for disco lights.
 
-The rest of the electronics will be housed in an aluminium enclosure and battery powered for safety. The cables running between the sensors and enclosure are sheathed in steel braid.
+The rest of the electronics will be housed in an aluminium enclosure and battery powered for safety. The cables running between the sensors and enclosure need to be sheathed in steel braid.
 
+## Breadboard version
 ![Electronics](https://github.com/wirebadger/mouse-wheel/blob/master/images/IMG_0183.JPG)
+
+## First Build
+
 
 
 Pro Mini connections:
