@@ -34,6 +34,7 @@ Pro Mini connections:
 |D8|11| Wake up switch | 
 |A4|-| SDA I2C line (pulled up to 3v3 with 4K7 resistor) |
 |A5|-| SCL I2C line (pulled up to 3v3 with 4K7 resistor) |
+|A0|17| mid point of Vraw resistor divider (2x100k) |
 |Vraw|24| Unregulated supply|
 |3V3|21| Supply to sensor and display|
 |GND|4| Common ground |
