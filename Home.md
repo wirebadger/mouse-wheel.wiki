@@ -44,6 +44,7 @@ Pro Mini connections:
 |GND|4| Common ground |
 |RXD|2| Pull high with 100k |
 
+![Schematic](https://github.com/wirebadger/mouse-wheel/blob/master/images/schematic.png)
 
 The display is the AdaFruit OLED 128x32 I2C module
 
